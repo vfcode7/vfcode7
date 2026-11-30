@@ -35,7 +35,7 @@ Acredito que a melhor maneira de aprender é construindo, experimentando e resol
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=htm5,css3,react,typescript,nodejs&theme=dark" />
+<img src="https://skillicons.dev/icons?i=htm,css,react,typescript,nodejs&theme=dark" />
 
 </div>
 
