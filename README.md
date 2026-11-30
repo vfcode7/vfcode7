@@ -3,7 +3,7 @@
 
 # 👨‍💻 VINXZ | DEVELOPER
 
-<img src="assets/ogz-loop.gif" width="100%" alt="Developer animation"/>
+<img src="ogz-loop.gif" width="100%" alt="Developer animation"/>
 
 ### Building ideas into digital solutions.
 
