@@ -21,7 +21,7 @@
 Olá! Sou desenvolvedor com interesse em tecnologia, engenharia de software e construção de soluções digitais.
 
 - 🎓 Ensino Médio Técnico em Desenvolvimento de Sistemas concluído.
-- 💻 Atualmente trabalho com desenvolvimento **Front-End na @Elevare-Edu**, atuando na construção de interfaces e aplicações web.
+- 💻 Atualmente trabalho com desenvolvimento **Front-End na [@Elevare-Edu](https://github.com/Elevare-Edu).**, atuando na construção de interfaces e aplicações web.
 - 🚀 Em 2027, iniciarei minha graduação em **Engenharia de Software**.
 - 🌐 Também desenvolvo projetos através da **OGZ Corporation**.
 
