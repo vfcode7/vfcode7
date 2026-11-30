@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="ogz-loop.gif" width="100%" alt="Developer animation"/>
+<img src="vfcode7-loop.gif" width="100%" alt="Developer animation"/>
 
 # vfcode7
 
