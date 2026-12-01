@@ -95,10 +95,6 @@ Projeto web desenvolvido pela OGZ Corporation.
 </tr>
 </table>
 
-<a href="https://vfcode7.github.io/ogz-corporation/">
-<img src="https://img.shields.io/badge/OGZ_CORPORATION-PORTFOLIO-111827?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
 </div>
 
 ---
